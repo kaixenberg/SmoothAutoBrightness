@@ -1,0 +1,7 @@
+id=smoothbright
+name=Smooth Auto Brightness
+version=v1
+versionCode=1
+author=kaixenberg
+description=Slower auto-brightness fades so brightness rises and falls smoothly instead of in steps. Patches the ROM's display config at install; takes effect after a reboot.
+updateJson=https://raw.githubusercontent.com/kaixenberg/SmoothAutoBrightness/main/update.json
